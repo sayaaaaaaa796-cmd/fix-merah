@@ -1,0 +1,33 @@
+{
+  "name": "bot-fix-merah-whatsapp",
+  "version": "3.0.0",
+  "description": "Bot Fix Merah WhatsApp dengan QRIS DANA",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js",
+    "dev": "nodemon bot.js"
+  },
+  "keywords": [
+    "telegram-bot",
+    "whatsapp",
+    "fix-merah",
+    "qris",
+    "dana"
+  ],
+  "author": "Azxyzzz",
+  "license": "MIT",
+  "dependencies": {
+    "archiver": "^6.0.1",
+    "crypto": "^1.0.1",
+    "dotenv": "^16.6.1",
+    "google-libphonenumber": "^3.2.44",
+    "imapflow": "^1.0.162",
+    "logging": "^4.2.0",
+    "nodemailer": "^6.10.1",
+    "qrcode": "^1.5.4",
+    "telegraf": "^4.16.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}

@@ -1,0 +1,21 @@
+[
+    {
+        "userId": 7678708903,
+        "phoneNumber": "+62 831-4568-759",
+        "sensorNumber": "+62 *** *** *** 759",
+        "fromEmail": "ca5933536@gmail.com",
+        "toEmail": "support@support.whatsapp.com",
+        "messageId": "<8556f13cf947c566327587a91f89a52e@hotmail.com>",
+        "timestamp": "2026-07-03T07:04:21.559Z"
+    },
+    {
+        "userId": 7678708903,
+        "phoneNumber": "+62 831-7358-0189",
+        "sensorNumber": "+628 *** *** *** * 189",
+        "fromEmail": "ca5933536@gmail.com",
+        "toEmail": "android@support.whatsapp.com",
+        "messageId": "<bd9121ad9557275cb09276af44e0a2d2@gmail.com>",
+        "timestamp": "2026-07-03T09:43:30.769Z",
+        "usedReferral": false
+    }
+]

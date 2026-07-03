@@ -1,0 +1,12 @@
+[
+    {
+        "transactionId": "DEP-17830444903360540",
+        "userId": 7678708903,
+        "amount": 5000,
+        "uniqueCode": "087",
+        "totalAmount": 5087,
+        "status": "verified",
+        "verifiedAt": "2026-07-03T02:08:24.948Z",
+        "verifiedBy": 7678708903
+    }
+]
